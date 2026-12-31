@@ -4,102 +4,97 @@
 
 # SimLink for The Sims 3
 
-> “Got a minute? Come over to my place. I’ll give you the shell.”
+SimLink expands town storytelling and social gameplay. Sims can hear about what happens around town and respond based on their personalities, relationships and experiences. Read the papers, browse the social feed and text other Sims from the in-game phone. Use the desktop Agent to view history, generate stories and manage automation.
 
-Cody’s been asking about the seashells you collected. You suggest meeting at the park, but she’s tied up at art club. By the time you ask again, she’s already in bed. What if you change the invitation?
+**Features share context.** Events covered by the town papers can come up in conversation or inspire posts. A text can lead to someone coming over or heading out to meet you. Earlier conversations and social posts can inform later interactions and Town Stories. What a Sim says depends on what they know, who they’re talking to and what’s happening at the time.
 
-> **Cody** · “Did you find anything pretty and rare?”  
-> **You** · “I did! Are you free? I’ll bring it to the park.”  
-> **Cody** · “I can’t get away from art club right now.”  
-> **Later** · “I’m home and I’m not moving. Hang on to it for me!”
-
-![Two conversations about meeting at the park](media/invite.png)
-
-*Fig. 1 · Two attempts to deliver one seashell.*
-
-> **Game notification** · “Cody has agreed to come over.”
-
-![The game confirms that Cody is coming over](media/visit.png)
-
-*Fig. 2 · A change of venue does the trick.*
-
-SimLink brings the everyday life of your save into texts, newspapers and stories. The in-game mod records what happens around town. A Windows desktop companion, the Agent, connects to the AI service you choose. Sims can draw on their personalities, relationships, current circumstances and earlier conversations when they reply.
+| Component | Role |
+| --- | --- |
+| Core mod | Adds the SimLink phone apps and records Sims and town events. Comes in editions with and without NRaas StoryProgression support. |
+| SimLink IO | Passes save data and action requests between the game and the Agent. |
+| Windows Agent | Connects to your chosen AI service, manages save data and settings, shows history and generates content, including Town Stories. |
+| Optional mods | Live Chat, Mind Reading and Inner Thoughts, and Heart Signal. |
 
 [Download v3.0 for Windows](https://github.com/augufox/SimLink/releases/download/v3.0/SimLink_v3.0.zip) · [Installation](#installation) · [Release notes](https://github.com/augufox/SimLink/releases/tag/v3.0)
 
-## Messages · 模信
+## 1. Town Newspapers
 
-Text a Sim you know from your phone or the Agent. They might write first, or be too busy to reply. Invite them over, suggest a meeting place or ask them on a date. If they agree and the game allows it, they can actually head out to meet you.
+With subscriptions enabled and the Agent running, the previous day’s edition starts generating at **03:15 in-game**. It reaches the phone when generation finishes. The Agent can browse past issues, generate an edition for a specific day, export it and adjust each paper’s editorial voice.
 
-Friends can send holiday gifts. Someone might even ask you to go steady. Say yes, turn them down or ask for time to think. To send a gift from household funds, type `/转账 500 Happy holidays!` in the in-game chat.
-
-| A holiday gift | A confession from the butler |
+| Paper | Focus |
 | --- | --- |
-| “I’m done with him for good this time. … Spring’s here, handsome. Go have a drink on me.” | “Somewhere along the way, you became more than my employer or an old friend. Would you go steady with me?” — “We have no future together.” — “All right. I understand. … I’ve still got the house to tidy.” |
-| ![A red envelope worth 420 Simoleons](media/gift.png) | ![The butler asks to go steady and gets turned down](media/letter.png) |
-| *Fig. 3 · A breakup and a §420 gift in the same conversation.* | *Fig. 4 · Back to the chores after a difficult question.* |
+| Today’s Brief | Major town events and milestones in residents’ lives |
+| Community Watch | Neighborhood changes and community life |
+| Gossip Central | Romance, breakups and relationship gossip |
+| Over Tea | Family visits, routines and lighter stories |
 
-## Moments · 朋友圈
+![Four newspaper panels with English text from the featured stories](media/press-en.png)
 
-Post a thought, leave a like or reply to a particular comment. Sims post about town events and the little things on their minds. You decide whether your active Sims can post, like or comment on their own.
+*Fig. 1 · The four papers from the same issue. English panels summarize the original articles.*
 
-> **Post** · “New rule! From now on, anyone who eats with me has to offer me a bite of something good. I have a perfectly good reason.”  
-> **Replies** · “Well, congratulations!” · “What’s the good news? Just say what you’re craving!” · “Fine, take all the meat on my plate. Now spill!”
+## 2. Social Feed
 
-![A food-related announcement and three comments](media/moments.png)
+Sims post about things that happen to them, stories in the papers, and people in their social circle. They can address someone indirectly or share their interests and routines. Post, like, comment or reply from the phone or the Agent. Automatic posts, likes and comments for your active Sims have separate controls.
 
-*Fig. 5 · Friends have a few theories about the new dinner rule.*
+![Social posts and replies translated inside the screenshot](media/moments-en.png)
 
-## Town newspapers · 城镇日报
+*Fig. 2 · The feed and a thread of comments.*
 
-The same day looks different depending on whose paper you pick up. Read all four on your phone, or open the Agent to browse past issues, generate an edition for a specific day or export it. Each paper has its own editable voice.
+## 3. Messages
 
-| Top left · Today’s Brief | Top right · Community Watch |
+Switch between active Sims to browse their contacts and send texts on the phone or in the Agent. Replies can draw on the recipient’s personality, relationships, location, activity, mood and recent chats. Contacts can also message you first. Send money from household funds, receive holiday gifts, respond to a confession or invite someone over or out to a venue. The other Sim needs to agree and the game must allow the visit. You can accept, decline or ask for time to consider a confession.
+
+![The contact list and a full chat view with English overlays](media/sms-full-en.png)
+
+*Fig. 3 · The contact list and the full chat interface.*
+
+| Receiving a holiday gift | Sending money and getting a reply |
 | --- | --- |
-| A writer gets a promotion just as her relationship ends. A local teen starts high school. | A move to a better home raises a question for the neighborhood. How do you keep old friendships alive when everyone moves away? |
-| **Bottom left · Gossip Central** | **Bottom right · Over Tea** |
-| A business figure and a rising journalist quietly get together while a writer and her partner split. | A retired musician crosses town to visit his daughter. After a big week at work, a meal with Dad might be just what she needs. |
+| ![A §420 holiday gift with translated text](media/receive-en.png) | ![A §250 transfer with the recipient’s reply translated](media/send-en.png) |
+| *Fig. 4 · An incoming holiday gift worth §420.* | *Fig. 5 · The recipient teases you, then accepts the §250.* |
 
-![A four-panel spread of the local newspapers](media/press.png)
+| Responding to a confession | Inviting someone over |
+| --- | --- |
+| ![A translated confession and response](media/confess-en.png) | ![A translated invitation to come over](media/invite-detail-en.png) |
+| *Fig. 6 · An excerpt from a confession and the player’s reply.* | *Fig. 7 · Changing the invitation to the player’s home.* |
 
-*Fig. 6 · Issue 100 of all four papers, in the order shown above.*
+![English translation inside the game’s notification confirming the visit](media/visit-en.png)
 
-## Town Stories · 小镇故事
+*Fig. 8 · The game confirms that Cody has agreed to come over.*
 
-Where would you start a short story about that writer? With the promotion, or with her father knocking at the door?
+## 4. Live Chat
 
-Choose a Sim or household, a date range and a supporting cast in the Agent. Pick a style and length, decide how freely to adapt events, then add a writing prompt. Stories can draw on relationships, events, the lead Sim’s message history and their own posts. Stories are saved with the current save’s data and can be exported as TXT or Markdown.
+Install the Live Chat add-on to choose how conversations play out. Write each turn yourself, let the Sims continue automatically, give them a topic, or select Casual Chat to let them open on their own. Conversation bubbles appear in the game. The Agent keeps a history by location and lets you adjust how often autonomous chats happen.
 
-## Optional features
+![Lali and Dixie talk about Lali’s father with English subtitles on the footage](media/father-en.gif)
 
-### Live Chat · 实时对话
+*Fig. 9 · A topic-led conversation about Lali’s father.*
 
-Click another Sim and choose **随便聊聊** to let them break the ice. Choose **实时对话（SimLink）** to write your own lines, give them a topic or let them keep talking. In the Agent you can revisit conversations by location and set how often Sims strike up conversations on their own.
+## 5. Mind Reading and Inner Thoughts
 
-![Lali and Dixie argue, with timed English subtitles above the original Chinese dialogue](media/chat-en.gif)
+Install the Mind Reading add-on and select a Sim to see what’s on their mind. Enable automatic thoughts to get occasional glimpses prompted by what’s happening in the game. The Agent can search the history by Sim.
 
-*Fig. 7 · Lali needs some time alone. Unfortunately, she opens with “You’re kind of annoying.”*
+![English text inside Dixie’s thought notification](media/thought-en.png)
 
-### Mind Reading and Inner Thoughts · 读心术与自动心声
+*Fig. 10 · Dixie’s reaction to a ghost story.*
 
-Click a Sim and choose **读心术** to see what’s on their mind. Turn on automatic thoughts to get occasional glimpses throughout the day. Search the history by Sim in the Agent.
+| Writing | Dreaming |
+| --- | --- |
+| ![English text inside the writer’s thought notification](media/writing-en.png) | ![English text inside the dream notification](media/dream-en.png) |
+| *Fig. 11 · A writer revises the opening of a novel.* | *Fig. 12 · A sleeping Sim asks Rubén to stay.* |
 
-> **Dixie** · “Lali always makes such a fuss when she tells these stories. It’s not scary at all. The plot’s so fake… But she’s having so much fun. I’ll let her carry on.”
+## 6. Heart Signal
 
-![Dixie listening to a ghost story while privately critiquing the plot](media/thought.jpg)
+Filter residents by trait, age, gender and relationship status, and browse one-way and mutual matches. Profiles show relationship status, work, interests, traits and compatibility scores. Send a friend request from the profile to unlock calling and invitations once you become friends. Search and compatibility scores are calculated in the game without an AI call.
 
-*Fig. 8 · A decidedly unimpressed audience of one.*
+| Before adding a friend | After becoming friends |
+| --- | --- |
+| ![English labels above the disabled call and invite controls](media/heart-before-en.png) | ![English labels above the enabled call and invite controls](media/heart-after-en.png) |
+| *Fig. 13 · The friend request button is available.* | *Fig. 14 · Calling and invitations are available. The two captures use different Sims to show each state.* |
 
-### Heart Signal · 心动信号
+## 7. Town Stories
 
-Find residents by trait, age, gender and relationship status. Open a profile to send a friend request. The game calculates matches locally, without an AI call.
-
-> **Left** · Choose up to five traits, select gender and age, and optionally tick “Singles only.”  
-> **Right** · Switch between “Who I like,” “Who likes me” and “Best matches.” The last tab shows mutual compatibility.
-
-![The search filters and three ranked matches](media/heart.png)
-
-*Fig. 9 · Search by preference or check for mutual interest.*
+Choose a date range, a lead Sim or household, supporting characters, a style and length in the Agent. Add a prompt to guide the story. It can draw on town events, relationships, the lead Sim’s message memories and their social posts. Stories are saved with the current save and can be exported as TXT or Markdown.
 
 ## Installation
 

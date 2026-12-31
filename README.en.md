@@ -78,7 +78,7 @@ Filter residents by trait, age, gender and relationship status, and browse one-w
 
 SimLink records supported events from the base game, including career changes, promotions and relationship milestones. The core package with NRaas support also imports stories from NRaas StoryProgression. In the Agent, pick a town day, search by Sim, event or location, and select a row to read its details. These records provide material for the newspapers and Town Stories.
 
-![Day 125 in the Event Log](media/event-log-en.png)
+![Day 125 in the Event Log with preview English labels](media/event-log-en.png)
 
 ## 8. Town Stories
 
@@ -86,12 +86,14 @@ Choose a date range, a lead Sim or household, supporting characters, a style and
 
 ## Installation
 
+Folder and button names below use provisional English translations.
+
 1. Close the game and Agent, back up your save and extract the [v3.0 ZIP](https://github.com/augufox/SimLink/releases/download/v3.0/SimLink_v3.0.zip).
-2. In `00_前置文件`, put `SimLinkIO.package` in your Sims 3 user folder under `Mods\Packages`. Put `SimLinkIO.asi` in the game installation’s `Game\Bin`, next to `TS3W.exe` or `TS3.exe`. Skip the optional `ddraw.dll` if you already have a working ASI loader.
-3. In `01_Mod`, choose **one** core package. Use `SimLink.package` with NRaas StoryProgression or `SimLink_WithoutNRaas.package` without it. Place it in `Mods\Packages`. Add any of the three optional packages from `02_选装` there too.
+2. From the prerequisites folder, put `SimLinkIO.package` in your Sims 3 user folder under `Mods\Packages`. Put `SimLinkIO.asi` in the game installation’s `Game\Bin`, next to `TS3W.exe` or `TS3.exe`. Skip the optional `ddraw.dll` if you already have a working ASI loader.
+3. From the mod folder, choose **one** core package. Use `SimLink.package` with NRaas StoryProgression or `SimLink_WithoutNRaas.package` without it. Place it in `Mods\Packages`. Add any of the three optional packages from the Optional Add-ons folder there too.
 4. If upgrading, replace the old Agent and installed SimLink packages. Remove `00_SimLink_PathProvider.package`. Other mods may still need Battery Utility or S3SE. Delete `scriptCache.package` from your Sims 3 user folder after manual installation. If you use Tiny UI Fix, regenerate its patch.
-5. Run `02_Agent\SimLink.exe`. Under **设置 → API 设置**, enter your API key, base URL and model. Select **测试连接** to test, save, then **启动后台运行** to start the background service. Leave it running while you play.
-6. Load your save and select **查看手机** on your Sim’s phone. Use **检测最新存档** in the Agent if you need to check which save is active.
+5. Run `02_Agent\SimLink.exe`. Under **Settings → API Settings**, enter your API key, base URL and model. Select **Test Connection** to test, save, then **Start Backend** to start the background service. Leave it running while you play.
+6. Load your save and select **Check Phone** on your Sim’s phone. Use **Detect Latest Save** in the Agent if you need to check which save is active.
 
 Install v3.0 manually the first time. The Agent checks for updates at startup. When the download icon beside the version turns green, close the game, stop the background service and click the icon to choose components.
 

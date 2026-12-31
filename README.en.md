@@ -30,13 +30,13 @@ With subscriptions enabled and the Agent running, the previous day’s edition s
 
 ![Four newspaper panels with English text from the featured stories](media/press-en.png)
 
-*Fig. 1 · The four papers from the same issue. English panels summarize the original articles.*
+*Fig. 1 · The four papers from the same issue. The articles are translated from the original Chinese.*
 
 ## 2. Social Feed
 
 Sims post about things that happen to them, stories in the papers, and people in their social circle. They can address someone indirectly or share their interests and routines. Post, like, comment or reply from the phone or the Agent. Automatic posts, likes and comments for your active Sims have separate controls.
 
-![Social posts and replies translated inside the screenshot](media/moments-en.png)
+<img src="media/moments-en.png" alt="Social posts and replies translated inside the screenshot" width="928">
 
 *Fig. 2 · The feed and a thread of comments.*
 
@@ -44,7 +44,7 @@ Sims post about things that happen to them, stories in the papers, and people in
 
 Switch between active Sims to browse their contacts and send texts on the phone or in the Agent. Replies can draw on the recipient’s personality, relationships, location, activity, mood and recent chats. Contacts can also message you first. Send money from household funds, receive holiday gifts, respond to a confession or invite someone over or out to a venue. The other Sim needs to agree and the game must allow the visit. You can accept, decline or ask for time to consider a confession.
 
-![The contact list and a full chat view with English overlays](media/sms-full-en.png)
+<img src="media/sms-full-en.png" alt="The contact list and a full chat view, shown in English" width="868">
 
 *Fig. 3 · The contact list and the full chat interface.*
 
@@ -58,7 +58,7 @@ Switch between active Sims to browse their contacts and send texts on the phone 
 | ![A translated confession and response](media/confess-en.png) | ![A translated invitation to come over](media/invite-detail-en.png) |
 | *Fig. 6 · An excerpt from a confession and the player’s reply.* | *Fig. 7 · Changing the invitation to the player’s home.* |
 
-![English translation inside the game’s notification confirming the visit](media/visit-en.png)
+<img src="media/visit-en.png" alt="English translation inside the game’s notification confirming the visit" width="637">
 
 *Fig. 8 · The game confirms that Cody has agreed to come over.*
 
@@ -66,7 +66,7 @@ Switch between active Sims to browse their contacts and send texts on the phone 
 
 Install the Live Chat add-on to choose how conversations play out. Write each turn yourself, let the Sims continue automatically, give them a topic, or select Casual Chat to let them open on their own. Conversation bubbles appear in the game. The Agent keeps a history by location and lets you adjust how often autonomous chats happen.
 
-![Lali and Dixie talk about Lali’s father with English subtitles on the footage](media/father-en.gif)
+![Lali and Dixie talk about Lali’s father, with English text in their conversation bubbles](media/father-en.gif)
 
 *Fig. 9 · A topic-led conversation about Lali’s father.*
 

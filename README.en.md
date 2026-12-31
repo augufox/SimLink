@@ -30,15 +30,11 @@ With subscriptions enabled and the Agent running, the previous day’s edition s
 
 ![Four newspaper panels with English text from the featured stories](media/press-en.png)
 
-*Fig. 1 · The four papers from the same issue. The articles are translated from the original Chinese.*
-
 ## 2. Social Feed
 
 Sims post about things that happen to them, stories in the papers, and people in their social circle. They can address someone indirectly or share their interests and routines. Post, like, comment or reply from the phone or the Agent. Automatic posts, likes and comments for your active Sims have separate controls.
 
 <img src="media/moments-en.png" alt="Social posts and replies translated inside the screenshot" width="928">
-
-*Fig. 2 · The feed and a thread of comments.*
 
 ## 3. Messages
 
@@ -46,21 +42,13 @@ Switch between active Sims to browse their contacts and send texts on the phone 
 
 <img src="media/sms-full-en.png" alt="The contact list and a full chat view, shown in English" width="868">
 
-*Fig. 3 · The contact list and the full chat interface.*
+<img src="media/gift-received-en.png" alt="Incoming holiday gift" width="390">
 
-| Receiving a holiday gift | Sending money and getting a reply |
-| --- | --- |
-| ![A §420 holiday gift with translated text](media/receive-en.png) | ![A §250 transfer with the recipient’s reply translated](media/send-en.png) |
-| *Fig. 4 · An incoming holiday gift worth §420.* | *Fig. 5 · The recipient teases you, then accepts the §250.* |
+<img src="media/send-en.png" alt="Outgoing transfer and reply" width="520">
 
-| Responding to a confession | Inviting someone over |
-| --- | --- |
-| ![A translated confession and response](media/confess-en.png) | ![A translated invitation to come over](media/invite-detail-en.png) |
-| *Fig. 6 · An excerpt from a confession and the player’s reply.* | *Fig. 7 · Changing the invitation to the player’s home.* |
+<img src="media/confess-en.png" alt="Confession and reply" width="500">
 
-<img src="media/visit-en.png" alt="English translation inside the game’s notification confirming the visit" width="637">
-
-*Fig. 8 · The game confirms that Cody has agreed to come over.*
+<img src="media/visit-confirmed-en.png" alt="Invitation followed by its in-game confirmation" width="560">
 
 ## 4. Live Chat
 
@@ -68,31 +56,31 @@ Install the Live Chat add-on to choose how conversations play out. Write each tu
 
 ![Lali and Dixie talk about Lali’s father, with English text in their conversation bubbles](media/father-en.gif)
 
-*Fig. 9 · A topic-led conversation about Lali’s father.*
-
 ## 5. Mind Reading and Inner Thoughts
 
 Install the Mind Reading add-on and select a Sim to see what’s on their mind. Enable automatic thoughts to get occasional glimpses prompted by what’s happening in the game. The Agent can search the history by Sim.
 
 ![English text inside Dixie’s thought notification](media/thought-en.png)
 
-*Fig. 10 · Dixie’s reaction to a ghost story.*
+<img src="media/writing-scene-en.jpg" alt="A Sim writing at her laptop" width="920">
 
-| Writing | Dreaming |
-| --- | --- |
-| ![English text inside the writer’s thought notification](media/writing-en.png) | ![English text inside the dream notification](media/dream-en.png) |
-| *Fig. 11 · A writer revises the opening of a novel.* | *Fig. 12 · A sleeping Sim asks Rubén to stay.* |
+<img src="media/dream-scene-en.jpg" alt="A sleeping Sim and her dream" width="920">
 
 ## 6. Heart Signal
 
 Filter residents by trait, age, gender and relationship status, and browse one-way and mutual matches. Profiles show relationship status, work, interests, traits and compatibility scores. Send a friend request from the profile to unlock calling and invitations once you become friends. Search and compatibility scores are calculated in the game without an AI call.
 
-| Before adding a friend | After becoming friends |
-| --- | --- |
-| ![English labels above the disabled call and invite controls](media/heart-before-en.png) | ![English labels above the enabled call and invite controls](media/heart-after-en.png) |
-| *Fig. 13 · The friend request button is available.* | *Fig. 14 · Calling and invitations are available. The two captures use different Sims to show each state.* |
+<img src="media/profile-full-en.png" alt="Full profile before adding a friend" width="440">
 
-## 7. Town Stories
+<img src="media/heart-after-en.png" alt="Profile actions after becoming friends" width="440">
+
+## 7. Event Log
+
+SimLink records supported events from the base game, including career changes, promotions and relationship milestones. The core package with NRaas support also imports stories from NRaas StoryProgression. In the Agent, pick a town day, search by Sim, event or location, and select a row to read its details. These records provide material for the newspapers and Town Stories.
+
+![Day 125 in the Event Log](media/event-log-en.png)
+
+## 8. Town Stories
 
 Choose a date range, a lead Sim or household, supporting characters, a style and length in the Agent. Add a prompt to guide the story. It can draw on town events, relationships, the lead Sim’s message memories and their social posts. Stories are saved with the current save and can be exported as TXT or Markdown.
 

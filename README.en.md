@@ -145,6 +145,12 @@ Sims post about their experiences and daily lives, and respond to newspaper repo
 | **Automation** | Automatic posts, likes and comments are set separately for each active Sim. Active Sims don’t post automatically by default |
 | **Batch generation** | Generates posts for a range of days, or for the last 7 game days by default |
 
+<details>
+<summary>Show all 24 subjects</summary>
+<br>
+Daily life, reflections, opinions, relationships, family, home life, parenting, pets, careers, school, skills and hobbies, creative work, harvests, shopping, food and leisure, travel, weather, star signs, celebrity, supernatural life, current wishes, lifetime wishes, responses to the news, responses to other posts.
+</details>
+
 ## Messages
 
 One-to-one chats with other Sims. Replies take into account the Sim’s traits, mood, job, location, current activity, relationship with the player’s Sim and past chats.

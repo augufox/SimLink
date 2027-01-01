@@ -399,7 +399,7 @@ Agent 是 SimLink 的 Windows 桌面程序，负责整理记忆、调用 AI 和�
 
 **免费分享，禁止盗卖。**
 
-- 问题反馈：QQ 群 459310093
+- 问题反馈：QQ 群 459310093，邮箱 everla5t1ng@qq.com
 - 支持作者：[爱发电](https://paygatewayabcdefg.ifdian.net/a/fox82)
 
 <sub>配图根据中文版实机画面整理。</sub>
